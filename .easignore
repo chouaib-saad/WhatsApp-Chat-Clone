@@ -1,0 +1,40 @@
+# EAS Build ignore file
+# Ignore files that cause Windows path issues
+
+# Node modules are installed on the build server
+node_modules/
+
+# Git
+.git/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Cache
+.cache/
+.expo/
+.metro-health-check*
+
+# Test
+coverage/
+__tests__/
+
+# Temp files
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Windows AppData (should not be in project)
+AppData/
+
+# LevelDB files
+*.ldb
+leveldb/
